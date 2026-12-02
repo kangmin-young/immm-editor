@@ -1,6 +1,6 @@
 {
- "version": "0.52.5",
- "sha256": "c932d0cbbac53eb1e5788c229728ecb3dceebb9b421d28346367f11ed57b0569",
- "notes": "업데이트 확인 고침: 난독화 뒤에도 쇼핑몰이 지금 버전을 읽을 수 있게 (0.52.3 · 0.52.4 난독화본은 다음 업데이트를 못 받음 → 직접 한 번 올려야 함). 기능은 0.52.4 와 같음",
- "sig": "WB4WPZVmGKda6sSEApgJRIp96k2pDx0AsCTxPxNKLB8K8cs7Btqm/TTRPgv35UdOEU2hLWTo9R0n5Fx+x8Afzg=="
+ "version": "0.52.6",
+ "sha256": "75a733fc3f9ad3a789f6da8a0062129492cadcf7e57568561b5274129168afda",
+ "notes": "사진 칸 아래에 권장 크기 표시 (스킨 editor-presets 의 sizes)",
+ "sig": "S0T0aVRBGk27ruvxhTxnPKkoqaRxznk9Ny19Gqnz8TDSZ/uQtNPpgnWewy4WHYROwtFrC2atcDfShkFq86YKWA=="
 }
