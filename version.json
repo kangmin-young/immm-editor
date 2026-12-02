@@ -1,6 +1,6 @@
 {
- "version": "0.52.4",
- "sha256": "acf51da3cc730a82818a6b59aa7178dad7cb8801bd0b6fc9439343e6365dcc2f",
- "notes": "디자인 FTP 쇼핑몰(새로 만든 아이디)에서 올린 이미지가 안 보이던 문제: 이미지 주소를 그 쇼핑몰의 CDN 주소로 저장. 데모몰은 자기 주소를 붙여 저장(구매자 쇼핑몰에서도 보이게)",
- "sig": "Vq9dRPayTS/1wVk3zafFO/e8wvM1XSAW6cLBmZY1yd7LfM3QkRaHCvoOouP+P5qVsu+YdXpAyktEnv3YwW1D1w=="
+ "version": "0.52.5",
+ "sha256": "c932d0cbbac53eb1e5788c229728ecb3dceebb9b421d28346367f11ed57b0569",
+ "notes": "업데이트 확인 고침: 난독화 뒤에도 쇼핑몰이 지금 버전을 읽을 수 있게 (0.52.3 · 0.52.4 난독화본은 다음 업데이트를 못 받음 → 직접 한 번 올려야 함). 기능은 0.52.4 와 같음",
+ "sig": "WB4WPZVmGKda6sSEApgJRIp96k2pDx0AsCTxPxNKLB8K8cs7Btqm/TTRPgv35UdOEU2hLWTo9R0n5Fx+x8Afzg=="
 }
