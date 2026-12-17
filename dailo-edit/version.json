@@ -1,7 +1,7 @@
 {
  "skin": "dailo-edit",
- "version": "4.0.0",
- "sha256": "968f9378e2792d6a1a409f5e380a40d962f2d65ef2a53385b6c3b2ba4c5106dc",
- "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
- "sig": "GMe5oFqI0bvguRQe3Onsm5DytlkOxQUsEpWRQg5V0d/Kq9yOo3hamFid/LQgKnCaYoJZRKf5L+QI35+Ncp0XcQ=="
+ "version": "4.0.1",
+ "sha256": "e76a76a3dafc4f61e5a41761d47a3a32c3dfaf49062c79f458912cf3c047c210",
+ "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
+ "sig": "GraSX35shdQqAE6x2KN7OfQ1PnrdOU9sTHVlkGVN6HTxgYnEmmgmIzif2+ZWwDEaazJIby3PpNGN3BinsYAscg=="
 }

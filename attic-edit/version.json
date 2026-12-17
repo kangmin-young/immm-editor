@@ -1,7 +1,7 @@
 {
  "skin": "attic-edit",
- "version": "1.0.0",
- "sha256": "329889911934d7b395006d94ccf8dbfe9f56d2a7a6ff2d11473ca42cc247d4cb",
- "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
- "sig": "FSrYo5M4CLT4KV6nofkagipf5na43GFKIMffVa0iX5MDKCgoYdf/feumg8CsLCRPeoJhF/bwDUMnBBoyYF/qGQ=="
+ "version": "1.0.1",
+ "sha256": "bce798867b12b2e8d293653bb84abfa1004f6ebd440a2eb1d77dcd0784e2d17c",
+ "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
+ "sig": "gk733miTzPXEoyeXGhbjVpvOm4XPZzNz+gaBFXQi83GApkGDHUV0pXizAe7UCzRskgM7QgrEAt7xWxkyPzeYeA=="
 }

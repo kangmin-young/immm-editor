@@ -1,7 +1,7 @@
 {
  "skin": "bodeul-edit",
- "version": "2.0.0",
- "sha256": "13be2a73ec9b3a7697150e1daaa9cc115958064e64043f831e162bff2c83c199",
- "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
- "sig": "jl6/+nW0mWplMUuoznCIQNJUsrCJVJNkryvLJsCRBtEuznUrGHfiCcrqsNdSJyhIQnkYKra+hhNGW0PU5ENBoQ=="
+ "version": "2.0.1",
+ "sha256": "89eb292745e5d91804fff922e1713447c6269d8300de032f9e80c264c3550f66",
+ "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
+ "sig": "T2+W4fHBN/L/E6KbwF5du13nS0ft0E54DDcStmXwqK+j0sR8A+bKKgwqw5q9AzKxZxlei3AoffTLggCv1P7/Bw=="
 }

@@ -1,7 +1,7 @@
 {
  "skin": "candid-edit",
- "version": "3.0.0",
- "sha256": "1cd11c3841e6b8b6fa041db4aca9997dcfc07e315f013e016101d56128be3b4d",
- "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
- "sig": "Y88ZmVwOgbQkGRuBjz4bJ9kFDzt6IuKfA5nkHnsiaHrSCuycJ71NctABr0FiPkq9ZWwR8MOWW4SWjt5+FGSvRQ=="
+ "version": "3.0.1",
+ "sha256": "b407fad3708f55f6b6f7d07311af36756ee49d7de6857de4b8235eb1c1d21f84",
+ "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
+ "sig": "pGhL3HaI/sY9Zv5c7c/cwDvjkLpecK/1IOXpY/QqOpPa7l6wCdbvr7qMx5RDP/kznGmZKcnlMelmR+P98mZOAw=="
 }
