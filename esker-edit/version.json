@@ -1,7 +1,7 @@
 {
  "skin": "esker-edit",
- "version": "5.0.1",
- "sha256": "d062b48d6f2ef2a8899768a99d3950a7002fbe96a264f5dd762b980b671a095c",
- "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
- "sig": "krsuQW38pKN0274csvO6bGXOR7MoyW+lOqGvdK0HJx/1A8m5qM3aNVt2j7CUKymCt47zpxA9fsG6zzGsN8eJ3Q=="
+ "version": "5.0.2",
+ "sha256": "5ad964c15e1bc3b9b081638d846bc24204cf227c9e9d48d23fb9c46389c29ec3",
+ "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
+ "sig": "CS7sa/e7VUyAZfHlqaXI9ss+F3vxNfikGv3IYtKRdpixr+EulUgrU/kjrHBNTIQBsEof8Jma9oGDDrjLUm2Lzw=="
 }

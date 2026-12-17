@@ -1,7 +1,7 @@
 {
  "skin": "dailo-edit",
- "version": "4.0.1",
- "sha256": "e76a76a3dafc4f61e5a41761d47a3a32c3dfaf49062c79f458912cf3c047c210",
- "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
- "sig": "GraSX35shdQqAE6x2KN7OfQ1PnrdOU9sTHVlkGVN6HTxgYnEmmgmIzif2+ZWwDEaazJIby3PpNGN3BinsYAscg=="
+ "version": "4.0.2",
+ "sha256": "b0c3b6fc826d30e9ec1334af15e848924e3a64efe5a1788cd5a780ccd0e2429b",
+ "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
+ "sig": "AAiU8BzzUFI80+8UdNQ05/y2fa40qQHOYH+UQC4OWdvcDhJ5dBS9W/owaR9JpqzwR9TtW1DZ9EwtiuCCxrdnXA=="
 }

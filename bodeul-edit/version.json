@@ -1,7 +1,7 @@
 {
  "skin": "bodeul-edit",
- "version": "2.0.1",
- "sha256": "89eb292745e5d91804fff922e1713447c6269d8300de032f9e80c264c3550f66",
- "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
- "sig": "T2+W4fHBN/L/E6KbwF5du13nS0ft0E54DDcStmXwqK+j0sR8A+bKKgwqw5q9AzKxZxlei3AoffTLggCv1P7/Bw=="
+ "version": "2.0.2",
+ "sha256": "9339f1e24b95009684d2696ace61d92c571ef9368d08d4e540bb80561e8cb961",
+ "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
+ "sig": "p42YHtMQZV0Ey2xsvQJZGwhjz2kq1IJT8zuqdLDNKcw5jRga012QZFbboCSNsECAvw6TYAKRE1dlrFYkzC5qnw=="
 }

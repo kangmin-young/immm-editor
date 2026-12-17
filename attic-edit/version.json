@@ -1,7 +1,7 @@
 {
  "skin": "attic-edit",
- "version": "1.0.1",
- "sha256": "bce798867b12b2e8d293653bb84abfa1004f6ebd440a2eb1d77dcd0784e2d17c",
- "notes": "게시판 섹션에서 같은 게시판을 두 번 고르지 못하게 했고, 칸 이름에 왼쪽 · 오른쪽을 붙였어요. '이미 있어요' 안내 문구를 정리했어요.",
- "sig": "gk733miTzPXEoyeXGhbjVpvOm4XPZzNz+gaBFXQi83GApkGDHUV0pXizAe7UCzRskgM7QgrEAt7xWxkyPzeYeA=="
+ "version": "1.0.2",
+ "sha256": "0b6bebeb4b1d7e3ccae5d4f400a7b5192d54bdee25eebb6e2527cfde543be603",
+ "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
+ "sig": "ALvxbzi2vBkkrFkDOsJNj9VH0Txahf2Kr0zNkAOJgOsFfA4tJDasDDTrpm+fC6UJUyAIBJluODddEYvjCbk29w=="
 }
