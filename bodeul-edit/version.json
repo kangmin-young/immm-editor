@@ -1,0 +1,7 @@
+{
+ "skin": "bodeul-edit",
+ "version": "2.0.0",
+ "sha256": "13be2a73ec9b3a7697150e1daaa9cc115958064e64043f831e162bff2c83c199",
+ "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
+ "sig": "jl6/+nW0mWplMUuoznCIQNJUsrCJVJNkryvLJsCRBtEuznUrGHfiCcrqsNdSJyhIQnkYKra+hhNGW0PU5ENBoQ=="
+}

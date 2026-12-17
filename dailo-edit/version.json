@@ -1,0 +1,7 @@
+{
+ "skin": "dailo-edit",
+ "version": "4.0.0",
+ "sha256": "968f9378e2792d6a1a409f5e380a40d962f2d65ef2a53385b6c3b2ba4c5106dc",
+ "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
+ "sig": "GMe5oFqI0bvguRQe3Onsm5DytlkOxQUsEpWRQg5V0d/Kq9yOo3hamFid/LQgKnCaYoJZRKf5L+QI35+Ncp0XcQ=="
+}

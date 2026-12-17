@@ -1,0 +1,7 @@
+{
+ "skin": "candid-edit",
+ "version": "3.0.0",
+ "sha256": "1cd11c3841e6b8b6fa041db4aca9997dcfc07e315f013e016101d56128be3b4d",
+ "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
+ "sig": "Y88ZmVwOgbQkGRuBjz4bJ9kFDzt6IuKfA5nkHnsiaHrSCuycJ71NctABr0FiPkq9ZWwR8MOWW4SWjt5+FGSvRQ=="
+}

@@ -1,0 +1,7 @@
+{
+ "skin": "attic-edit",
+ "version": "1.0.0",
+ "sha256": "329889911934d7b395006d94ccf8dbfe9f56d2a7a6ff2d11473ca42cc247d4cb",
+ "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
+ "sig": "FSrYo5M4CLT4KV6nofkagipf5na43GFKIMffVa0iX5MDKCgoYdf/feumg8CsLCRPeoJhF/bwDUMnBBoyYF/qGQ=="
+}
