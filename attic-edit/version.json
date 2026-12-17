@@ -1,7 +1,7 @@
 {
  "skin": "attic-edit",
- "version": "1.0.2",
- "sha256": "0b6bebeb4b1d7e3ccae5d4f400a7b5192d54bdee25eebb6e2527cfde543be603",
- "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
- "sig": "ALvxbzi2vBkkrFkDOsJNj9VH0Txahf2Kr0zNkAOJgOsFfA4tJDasDDTrpm+fC6UJUyAIBJluODddEYvjCbk29w=="
+ "version": "1.0.3",
+ "sha256": "d93736aafccf510e29ad246a1545b1a87ca443a9ddcea2d9e6b18f99c60dd235",
+ "notes": "되돌리기 · 다시 하기가 화살표 버튼(↶ ↷)이 되었어요. 마우스를 올리면 설명이 나와요.",
+ "sig": "zEhNsVH66hfhVv4b+zoN1GlVZ36yzerzlM3qKyNquAI41zf/jixDn/fyPt10b5fMz1B2xAgacK2P5KaZQGBSqQ=="
 }

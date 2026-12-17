@@ -1,7 +1,7 @@
 {
  "skin": "bodeul-edit",
- "version": "2.0.2",
- "sha256": "9339f1e24b95009684d2696ace61d92c571ef9368d08d4e540bb80561e8cb961",
- "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
- "sig": "p42YHtMQZV0Ey2xsvQJZGwhjz2kq1IJT8zuqdLDNKcw5jRga012QZFbboCSNsECAvw6TYAKRE1dlrFYkzC5qnw=="
+ "version": "2.0.3",
+ "sha256": "ba7ec400dadd756ecb616f261c28427e86f63a94ad40dd47f550c23cb8a1ae9b",
+ "notes": "되돌리기 · 다시 하기가 화살표 버튼(↶ ↷)이 되었어요. 마우스를 올리면 설명이 나와요.",
+ "sig": "jvdEH6o/5TWJca0zE0oTiTP++IeDXjWemmEJhqjINPe/mvo1sBMgWsD4mlrxaIq1hJfNxghaDIU4aniXXa2+qA=="
 }

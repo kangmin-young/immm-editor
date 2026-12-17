@@ -1,7 +1,7 @@
 {
  "skin": "fresa-edit",
- "version": "6.0.2",
- "sha256": "a38e431f1d6afe224d05abc680905d396b0ac96ed66c19c0ae48c0d71b778f30",
- "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
- "sig": "6dfQzaspvkED35IJGmMSLRTEulDy0h/2VkaIu8mrGmUWyjUvVCG/FLX3tSe+nqOuj3T46NZsDSM4NCzvNUPlVA=="
+ "version": "6.0.3",
+ "sha256": "2eaaf87b96d8e6f8335838cc1ed99d4ad15ab9f6ff1049caf2080894ccd7876b",
+ "notes": "되돌리기 · 다시 하기가 화살표 버튼(↶ ↷)이 되었어요. 마우스를 올리면 설명이 나와요.",
+ "sig": "VqodHCXR8uMJPCqs6wEbaixVSSYRkr3Zo5IioU9QPnDN+XprY8jTE81K5y7ewZe63qVNclJjoXiPULJnl5dnoQ=="
 }

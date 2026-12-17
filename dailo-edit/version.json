@@ -1,7 +1,7 @@
 {
  "skin": "dailo-edit",
- "version": "4.0.2",
- "sha256": "b0c3b6fc826d30e9ec1334af15e848924e3a64efe5a1788cd5a780ccd0e2429b",
- "notes": "되돌리기 · 다시 하기를 하면 그때 고른 섹션도 같이 돌아와요. 후기 팝업이 쇼핑몰 팝업 위에 보여요. '복사'로 이름을 통일했어요.",
- "sig": "AAiU8BzzUFI80+8UdNQ05/y2fa40qQHOYH+UQC4OWdvcDhJ5dBS9W/owaR9JpqzwR9TtW1DZ9EwtiuCCxrdnXA=="
+ "version": "4.0.3",
+ "sha256": "b149b725ac8058910c07f56b885ee7f7c36318afec8e2c906e60562bbdba7605",
+ "notes": "되돌리기 · 다시 하기가 화살표 버튼(↶ ↷)이 되었어요. 마우스를 올리면 설명이 나와요.",
+ "sig": "tRVL5y4Iw+h3cOHEPjsZRM1KmxQwpnyHgXkDTus4KsSCD6y5vSFd0WHw4r86jWF76Cg5/qZy0J4+whsvUN0Hyg=="
 }
