@@ -1,7 +1,7 @@
 {
  "skin": "esker-edit",
- "version": "6.0.0",
- "sha256": "d7ddaa35674d3390bee6e9da9f99736a185dca5a609fd4db27f6a89542cb0c5c",
+ "version": "5.0.0",
+ "sha256": "ac8a0d98341c01bb43f5b5e93f9a24f95d870cd955e89e5393f6d25563429176",
  "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
- "sig": "UKizYCwc/j3kL/LL0XzHQLsYifm5YCbi2hWadxFAtbhc/uegNKKc3DHJztYhgV3zJeKgpUy2kO79KGgEWmVsbg=="
+ "sig": "EGz+Mc6FgTwjEITkaae8F4cbgnYMVbdl7Ey/PjpJb2qZKHFR/Nx76ZZJPrTrQz4ZjXLhTTXboa+a2cak473jjQ=="
 }

@@ -1,7 +1,7 @@
 {
  "skin": "fresa-edit",
- "version": "7.0.0",
- "sha256": "a51f021ddbfefe7a2d573e1e215d501a39d7b435571bb0423446dc7cbe1727f9",
+ "version": "6.0.0",
+ "sha256": "57cfd4231190635e22765a42cc9926ac8776b2547c6489fd5491affe059718ce",
  "notes": "섹션 추가에 게시판 연동(후기 · 공지 · 갤러리)이 생기고, 링크에 https:// 가 자동으로 붙어요. 되돌린 뒤 섹션을 추가할 때 나던 오류를 고쳤어요.",
- "sig": "1v+HwteQAIug/FyBW33NispIwU3qt2cBdHyPpRTKWRUr8nr/z4Fg7LL57+WZxT9rM6Qo6T9j73uq5ZBUpoOJUA=="
+ "sig": "pRud+F+GPQGeLhMp3v5ovesxFyduPaAhg1yJ2Uxqab13YP7ZVMumAOfx8vlaj73b3neiSQ8Qs4I9fdRZ3eKtFw=="
 }
