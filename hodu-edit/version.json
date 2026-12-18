@@ -1,0 +1,7 @@
+{
+ "skin": "hodu-edit",
+ "version": "8.0.0",
+ "sha256": "655d942a3686907bf022238fa669d194eff9f8513ade67622c557ea62528ef26",
+ "notes": "호두 편집기 첫 공개 버전이에요. 섹션 · 게시판 연동 · 되돌리기와 다시 하기를 쓸 수 있어요.",
+ "sig": "AKaAQ7KTSp1QvoFioId5/S3CaHTfKMICUPCpfUBQOyjdVXejidElcG9WHspuq0jM8fEGZ3aCcD3Wzbq9UhyYWw=="
+}
